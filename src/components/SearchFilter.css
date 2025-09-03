@@ -1,0 +1,851 @@
+.search-filter-container {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.search-filter-container h3 {
+  margin-bottom: 1.5rem;
+  color: #4a4a4a;
+  font-size: 1.3rem;
+}
+
+.search-box {
+  display: flex;
+  margin-bottom: 1.5rem;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 0.8rem 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px 0 0 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.search-box input:focus {
+  outline: none;
+  border-color: #6e8efb;
+  box-shadow: 0 0 0 3px rgba(110, 142, 251, 0.2);
+}
+
+.search-box button {
+  background: #6e8efb;
+  color: white;
+  border: none;
+  padding: 0 1.2rem;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.search-box button:hover {
+  background: #5a7bef;
+}
+
+.filter-section {
+  margin-bottom: 1.5rem;
+}
+
+.filter-section h4 {
+  margin-bottom: 0.8rem;
+  color: #4a4a4a;
+  font-size: 1rem;
+}
+
+.mood-filters, .tag-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.mood-filters button, .tag-filters button {
+  padding: 0.5rem 1rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 20px;
+  background: #f5f5f5;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.mood-filters button:hover, .tag-filters button:hover {
+  background: #e0e0e0;
+}
+
+.mood-filters button.active, .tag-filters button.active {
+  background: #6e8efb;
+  color: white;
+  border-color: #6e8efb;
+}
+
+.date-filter {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.date-filter input {
+  padding: 0.5rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+}
+
+.date-filter button {
+  padding: 0.5rem 1rem;
+  background: #6e8efb;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.date-filter button:hover {
+  background: #5a7bef;
+}
+
+.dream-results {
+  margin-top: 1rem;
+}
+
+.dream-results h3 {
+  color: #343a40;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #eee;
+}
+
+.dream-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Dream card styles */
+.dream-card {
+  background-color: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+  border-left: 4px solid #6c757d; /* Default border */
+}
+
+.dream-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Mood-based coloring */
+.dream-card.happy {
+  border-left-color: #28a745;
+}
+
+.dream-card.neutral {
+  border-left-color: #ffc107;
+}
+
+.dream-card.anxious {
+  border-left-color: #fd7e14;
+}
+
+.dream-card.fearful {
+  border-left-color: #dc3545;
+}
+
+.dream-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.dream-header h4 {
+  margin: 0;
+  color: #212529;
+  font-size: 1.25rem;
+}
+
+.dream-date {
+  color: #6c757d;
+  font-size: 0.875rem;
+}
+
+.mood-indicator {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+/* Mood indicator colors */
+.mood-indicator.happy {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.mood-indicator.neutral {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.mood-indicator.anxious {
+  background-color: #ffe5d0;
+  color: #843d0b;
+}
+
+.mood-indicator.fearful {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.dream-text {
+  color: #495057;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  white-space: pre-line;
+}
+
+.dream-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag {
+  background-color: #e9ecef;
+  color: #495057;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+}
+
+/* No results message */
+.dream-results > p {
+  color: #6c757d;
+  font-style: italic;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .dream-list {
+    grid-template-columns: 1fr;
+  }
+  
+  .mood-filters, .tag-filters {
+    gap: 0.25rem;
+  }
+  
+  .mood-filters button, .tag-filters button {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+  }
+}
+
+/* Emotional Insights Styles */
+.emotional-insights {
+  margin-top: 2rem;
+  background-color: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.insight-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.insight-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.insight-card h4 {
+  margin-top: 0;
+  color: #495057;
+  font-size: 1rem;
+}
+
+.insight-card p {
+  font-size: 1.25rem;
+  margin: 0.5rem 0 0;
+  font-weight: bold;
+}
+
+/* Mood colors */
+.mood-happy { color: #28a745; }
+.mood-neutral { color: #ffc107; }
+.mood-anxious { color: #fd7e14; }
+.mood-fearful { color: #dc3545; }
+
+.trend-up { color: #28a745; }
+.trend-down { color: #dc3545; }
+.trend-neutral { color: #6c757d; }
+
+/* Mood distribution bars */
+.mood-distribution {
+  margin-top: 0.5rem;
+}
+
+.mood-bar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.mood-label {
+  width: 80px;
+  text-transform: capitalize;
+  font-size: 0.875rem;
+}
+
+.bar {
+  height: 20px;
+  margin: 0 0.5rem;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.bar.happy { background-color: #d4edda; }
+.bar.neutral { background-color: #fff3cd; }
+.bar.anxious { background-color: #ffe5d0; }
+.bar.fearful { background-color: #f8d7da; }
+
+.mood-count {
+  font-size: 0.75rem;
+  color: #6c757d;
+}
+
+/* Symbol Insights Styles */
+.symbol-insights {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.mood-symbol-group {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.mood-symbol-group h4 {
+  margin-top: 0;
+  color: #343a40;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.5rem;
+}
+
+.symbol-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.symbol-tag {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  color: #495057;
+  transition: all 0.2s;
+}
+
+.symbol-tag:hover {
+  background-color: #dee2e6;
+  transform: translateY(-2px);
+}
+
+/* Mood-specific colors */
+.mood-symbol-group[data-mood="happy"] h4 {
+  color: #28a745;
+}
+.mood-symbol-group[data-mood="neutral"] h4 {
+  color: #ffc107;
+}
+.mood-symbol-group[data-mood="anxious"] h4 {
+  color: #fd7e14;
+}
+.mood-symbol-group[data-mood="fearful"] h4 {
+  color: #dc3545;
+} 
+
+.no-correlations-message,
+.no-dreams-message {
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  margin-top: 1rem;
+  color: #6c757d;
+}
+
+.no-correlations-message ul {
+  margin-top: 0.5rem;
+  padding-left: 1.5rem;
+}
+
+.no-correlations-message li {
+  margin-bottom: 0.25rem;
+}
+
+.no-symbols-message {
+  color: #6c757d;
+  font-style: italic;
+  padding: 0.5rem;
+}
+
+/* Suggestions Container */
+.suggestions-container {
+  margin: 1.5rem 0;
+  padding: 1.5rem;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #6c757d;
+}
+
+.suggestions h4 {
+  margin-top: 0;
+  color: #343a40;
+  font-size: 1.1rem;
+}
+
+.suggestions p {
+  margin: 0.5rem 0;
+  color: #495057;
+}
+
+.prediction-confidence {
+  font-size: 0.85rem;
+  color: #6c757d;
+  font-style: italic;
+}
+
+/* Mood-specific suggestion colors */
+.suggestions-container[data-prediction="happy"] {
+  border-left-color: #28a745;
+  background-color: #d4edda;
+}
+
+.suggestions-container[data-prediction="anxious"] {
+  border-left-color: #fd7e14;
+  background-color: #ffe5d0;
+}
+
+.suggestions-container[data-prediction="neutral"] {
+  border-left-color: #ffc107;
+  background-color: #fff3cd;
+}
+
+.suggestions-container[data-prediction="fearful"] {
+  border-left-color: #dc3545;
+  background-color: #f8d7da;
+}
+
+/* Suggestions Container */
+.suggestions-container {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 2rem 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.suggestions-container h3 {
+  margin-top: 0;
+  color: #343a40;
+  border-bottom: 1px solid #dee2e6;
+  padding-bottom: 0.75rem;
+}
+
+/* Prediction Banner */
+.prediction-banner {
+  background: white;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-top: 1rem;
+}
+
+.prediction-mood {
+  font-weight: 600;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.confidence-badge {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  background: #e9ecef;
+  color: #495057;
+}
+
+/* Suggestion Content */
+.suggestion-content {
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.suggestion-content h4 {
+  margin: 0 0 1rem 0;
+  color: #212529;
+}
+
+.suggestion-activities {
+  margin: 1rem 0;
+}
+
+.suggestion-activities h5 {
+  font-size: 0.9rem;
+  margin: 0 0 0.5rem 0;
+  color: #495057;
+}
+
+.suggestion-activities ul {
+  padding-left: 1.25rem;
+  margin: 0;
+}
+
+.suggestion-activities li {
+  margin-bottom: 0.5rem;
+  color: #212529;
+}
+
+.suggestion-tip {
+  background: #f1f8ff;
+  padding: 0.75rem;
+  border-radius: 6px;
+  margin-top: 1rem;
+}
+
+.suggestion-tip h5 {
+  font-size: 0.9rem;
+  margin: 0 0 0.25rem 0;
+  color: #0056b3;
+}
+
+.suggestion-tip p {
+  margin: 0;
+  font-style: italic;
+  color: #0056b3;
+}
+
+/* Mood-specific colors */
+.happy { color: #28a745; }
+.anxious { color: #fd7e14; }
+.neutral { color: #6c757d; }
+.fearful { color: #dc3545; }
+
+.suggestion-content.happy {
+  border-left: 4px solid #28a745;
+  background-color: #d4edda20;
+}
+
+.suggestion-content.anxious {
+  border-left: 4px solid #fd7e14;
+  background-color: #fff3cd20;
+}
+
+.suggestion-content.neutral {
+  border-left: 4px solid #6c757d;
+  background-color: #e9ecef20;
+}
+
+.suggestion-content.fearful {
+  border-left: 4px solid #dc3545;
+  background-color: #f8d7da20;
+}
+
+/* No prediction state */
+.no-prediction {
+  text-align: center;
+  padding: 1rem;
+  color: #6c757d;
+}
+
+/* Archetype Insights Styles */
+.archetype-insights {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.archetype-insights h3 {
+  margin-top: 0;
+  color: #343a40;
+  border-bottom: 1px solid #dee2e6;
+  padding-bottom: 0.75rem;
+}
+
+.archetype-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.archetype-card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.25rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+
+.archetype-card:hover {
+  transform: translateY(-3px);
+}
+
+.archetype-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.archetype-header h4 {
+  margin: 0;
+  color: #212529;
+}
+
+.count-badge {
+  background: #6c757d;
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.archetype-examples,
+.archetype-prompts {
+  margin: 1rem 0;
+}
+
+.archetype-examples h5,
+.archetype-prompts h5 {
+  font-size: 0.85rem;
+  color: #495057;
+  margin-bottom: 0.5rem;
+}
+
+.archetype-examples ul,
+.archetype-prompts ul {
+  padding-left: 1.25rem;
+  margin: 0;
+}
+
+.archetype-examples li {
+  font-size: 0.85rem;
+  color: #6c757d;
+  margin-bottom: 0.25rem;
+}
+
+.archetype-prompts li {
+  font-size: 0.9rem;
+  color: #212529;
+  margin-bottom: 0.5rem;
+}
+
+/* Archetype-specific colors */
+.archetype-card.shadow {
+  border-left: 4px solid #dc3545;
+}
+
+.archetype-card.hero {
+  border-left: 4px solid #28a745;
+}
+
+.archetype-card.anima {
+  border-left: 4px solid #6f42c1;
+}
+
+.archetype-card.uncategorized {
+  border-left: 4px solid #6c757d;
+}
+
+.no-archetypes {
+  text-align: center;
+  padding: 1rem;
+  color: #6c757d;
+  font-style: italic;
+}
+
+/* Archetype frequency bars */
+.archetype-bar {
+  margin: 0.5rem 0;
+  display: flex;
+  align-items: center;
+}
+
+.archetype-label {
+  width: 120px;
+  font-weight: 500;
+}
+
+.archetype-count-bar {
+  background: #e9ecef;
+  height: 24px;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+  position: relative;
+}
+
+.archetype-count-bar .count {
+  position: absolute;
+  right: 8px;
+  color: white;
+  font-size: 0.8rem;
+}
+
+/* Archetype tags */
+.archetype-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.archetype-tag {
+  background: #f8f9fa;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.archetype-tag:hover {
+  background: #e9ecef;
+  transform: translateY(-2px);
+}
+
+/* Symbol Evolution Styles */
+.symbol-evolution {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 2rem 0;
+}
+
+.symbol-selector {
+  margin-bottom: 1.5rem;
+}
+
+.symbol-selector select {
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #ced4da;
+  min-width: 250px;
+}
+
+.evolution-details {
+  background: white;
+  padding: 1.25rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+  margin: 1.5rem 0;
+  border-left: 2px solid #dee2e6;
+}
+
+.timeline-event {
+  position: relative;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 4px;
+  background: #f8f9fa;
+}
+
+.timeline-event:before {
+  content: '';
+  position: absolute;
+  left: -2.35rem;
+  top: 1.5rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #6c757d;
+}
+
+.timeline-period {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #343a40;
+}
+
+.timeline-meaning,
+.timeline-context {
+  margin-bottom: 0.5rem;
+}
+
+.mood-badge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.meaning-changes {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+}
+
+.meaning-changes li {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px dashed #eee;
+}
+
+.change-detail {
+  padding: 0.5rem;
+  background: #f1f8ff;
+  border-radius: 4px;
+  margin: 0.5rem 0;
+  color: #0056b3;
+}
+
+.mood-change-note {
+  font-size: 0.85rem;
+  color: #6c757d;
+  font-style: italic;
+}
+
+/* Mood-specific colors */
+.timeline-event.happy:before { background: #28a745; }
+.timeline-event.anxious:before { background: #fd7e14; }
+.timeline-event.fearful:before { background: #dc3545; }
+.timeline-event.neutral:before { background: #ffc107; }
+
+.mood-badge.happy { background: #d4edda; color: #155724; }
+.mood-badge.anxious { background: #fff3cd; color: #856404; }
+.mood-badge.fearful { background: #f8d7da; color: #721c24; }
+.mood-badge.neutral { background: #e2e3e5; color: #383d41; }
+
+/* Font Awesome icons */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css');

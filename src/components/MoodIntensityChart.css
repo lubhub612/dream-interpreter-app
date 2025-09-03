@@ -1,0 +1,114 @@
+.mood-intensity-chart {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.mood-intensity-chart h3 {
+  margin-bottom: 1.5rem;
+  color: #4a4a4a;
+  font-size: 1.3rem;
+}
+
+.empty-message {
+  color: #666;
+  text-align: center;
+  padding: 1rem;
+}
+
+.chart-container {
+  margin-top: 1rem;
+}
+
+.custom-tooltip {
+  background: white;
+  padding: 0.8rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #f0f0f0;
+}
+
+.custom-tooltip .date {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #4a4a4a;
+}
+
+.custom-tooltip .mood {
+  margin-bottom: 0.3rem;
+}
+
+.custom-tooltip .mood[data-mood="happy"] {
+  color: #4caf50;
+}
+
+.custom-tooltip .mood[data-mood="neutral"] {
+  color: #2196f3;
+}
+
+.custom-tooltip .mood[data-mood="anxious"] {
+  color: #ff9800;
+}
+
+.custom-tooltip .mood[data-mood="fearful"] {
+  color: #f44336;
+}
+
+.custom-tooltip .mood[data-mood="confused"] {
+  color: #9c27b0;
+}
+
+.custom-tooltip .intensity {
+  margin-bottom: 0.3rem;
+  color: #666;
+}
+
+.custom-tooltip .description {
+  font-style: italic;
+  color: #666;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.mood-legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.color-box {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.mood-label {
+  text-transform: capitalize;
+}
+
+@media (max-width: 600px) {
+  .mood-legend {
+    gap: 1rem;
+  }
+  
+  .legend-item {
+    font-size: 0.8rem;
+  }
+  
+  .color-box {
+    width: 12px;
+    height: 12px;
+  }
+}

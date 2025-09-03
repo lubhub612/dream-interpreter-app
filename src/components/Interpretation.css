@@ -1,0 +1,72 @@
+.interpretation {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.interpretation h3 {
+  margin-bottom: 1rem;
+  color: #4a4a4a;
+}
+
+.interpretation-text {
+  margin-bottom: 1.5rem;
+  line-height: 1.7;
+}
+
+.symbols h4 {
+  margin-bottom: 0.8rem;
+  color: #4a4a4a;
+}
+
+.symbols ul {
+  list-style-type: none;
+}
+
+.symbols li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.symbols li:last-child {
+  border-bottom: none;
+}
+
+/* NLP-specific styles */
+.keywords {
+  margin-top: 1.5rem;
+}
+
+.keyword-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.keyword-tag {
+  background-color: #e0f7fa;
+  color: #00838f;
+  padding: 0.3rem 0.6rem;
+  border-radius: 1rem;
+  font-size: 0.9rem;
+}
+
+.interpretation-text {
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+/* Processing indicator */
+.processing-indicator {
+  display: inline-block;
+  margin-left: 0.5rem;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.6; }
+  50% { opacity: 1; }
+  100% { opacity: 0.6; }
+}

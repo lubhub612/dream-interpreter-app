@@ -1,0 +1,137 @@
+.archetype-analysis {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 2rem;
+}
+
+.archetype-analysis h3 {
+  color: #4a4a4a;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 0.5rem;
+}
+
+.intro-text {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.archetypes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.archetype-card {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 1.2rem;
+  border-left: 4px solid #6e8efb;
+}
+
+.archetype-name {
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+}
+
+.archetype-description {
+  color: #4a4a4a;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.matched-items {
+  margin-bottom: 0.8rem;
+}
+
+.matched-label {
+  display: block;
+  font-size: 0.8rem;
+  color: #666;
+  margin-bottom: 0.3rem;
+}
+
+.matched-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.symbol-tag {
+  background: #e3f2fd;
+  color: #1565c0;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.theme-tag {
+  background: #e8f5e9;
+  color: #2e7d32;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.interpretation {
+  background: #fff8e1;
+  padding: 0.8rem;
+  border-radius: 4px;
+  margin-top: 1rem;
+}
+
+.interpretation-text {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #5d4037;
+}
+
+.motifs-section {
+  border-top: 1px solid #f0f0f0;
+  padding-top: 1.5rem;
+}
+
+.motifs-section h4 {
+  color: #4a4a4a;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.motifs-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.motif-item {
+  background: #f5f5f5;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.motif-name {
+  font-weight: 500;
+  color: #4a4a4a;
+}
+
+.motif-details {
+  color: #666;
+  font-size: 0.8rem;
+  margin-left: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .archetypes-grid {
+    grid-template-columns: 1fr;
+  }
+}

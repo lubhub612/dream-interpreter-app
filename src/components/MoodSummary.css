@@ -1,0 +1,120 @@
+.mood-summary {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.mood-summary h3 {
+  margin-bottom: 1.5rem;
+  color: #4a4a4a;
+  font-size: 1.3rem;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.summary-card {
+  background: #f8f9fa;
+  padding: 1.2rem;
+  border-radius: 8px;
+}
+
+.summary-card h4 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  color: #4a4a4a;
+  font-size: 1rem;
+}
+
+.intensity-meter {
+  height: 24px;
+  background: #f0f0f0;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.intensity-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #6e8efb, #a777e3);
+  border-radius: 12px;
+  transition: width 0.5s ease;
+}
+
+.intensity-value {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-weight: bold;
+  font-size: 0.9rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.common-mood {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.mood-bubble {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.mood-name {
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+.mood-distribution {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.mood-dist-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.mood-label {
+  width: 70px;
+  text-transform: capitalize;
+  font-size: 0.9rem;
+}
+
+.mood-bar-container {
+  flex: 1;
+  height: 12px;
+  background: #f0f0f0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.mood-bar {
+  height: 100%;
+  border-radius: 6px;
+}
+
+.mood-count {
+  width: 30px;
+  text-align: right;
+  font-size: 0.8rem;
+  color: #666;
+}
+
+@media (max-width: 600px) {
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
